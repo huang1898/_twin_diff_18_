@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+.env
+*.log
+.venv/
+__pycache__/
+.idea/
+.vscode/
